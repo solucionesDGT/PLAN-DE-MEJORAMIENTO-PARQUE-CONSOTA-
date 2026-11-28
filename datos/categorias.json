@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "fuente": "Word «Mapa_interactiva.docx» (botones) y decisión D-02 (ids)",
+    "estado": {
+      "nombre": "verificado",
+      "orden": "verificado",
+      "ids": "verificado",
+      "color": "estimado",
+      "icono": "estimado",
+      "icono_3d": "estimado"
+    },
+    "nota": "Colores e iconos son propuesta de diseño, no oficiales del parque. icono: SVG plano (respaldo); icono_3d: render original hecho en Blender (blender/scripts/iconos.py), 256 × 256 WebP."
+  },
+  "categorias": [
+    {
+      "id": "alojamiento",
+      "orden": 1,
+      "nombre": "Alojamiento",
+      "color": "#6A3D9A",
+      "icono": "img/iconos.svg#alojamiento",
+      "icono_3d": "img/iconos/alojamiento.webp",
+      "ids": [
+        3,
+        4,
+        7,
+        43,
+        45
+      ]
+    },
+    {
+      "id": "gastronomia",
+      "orden": 2,
+      "nombre": "Gastronomía",
+      "color": "#C62828",
+      "icono": "img/iconos.svg#gastronomia",
+      "icono_3d": "img/iconos/gastronomia.webp",
+      "ids": [
+        26,
+        27,
+        29,
+        33,
+        36,
+        38,
+        44,
+        48,
+        51
+      ]
+    },
+    {
+      "id": "piscinas",
+      "orden": 3,
+      "nombre": "Piscinas y toboganes",
+      "color": "#1565C0",
+      "icono": "img/iconos.svg#piscinas",
+      "icono_3d": "img/iconos/piscinas.webp",
+      "ids": [
+        11,
+        15,
+        35,
+        40,
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "id": "sendero",
+      "orden": 4,
+      "nombre": "Sendero de la Memoria Indígena",
+      "color": "#6D4C41",
+      "icono": "img/iconos.svg#sendero",
+      "icono_3d": "img/iconos/sendero.webp",
+      "ids": [
+        37
+      ]
+    },
+    {
+      "id": "granja",
+      "orden": 5,
+      "nombre": "Granja de Noé",
+      "color": "#2E7D32",
+      "icono": "img/iconos.svg#granja",
+      "icono_3d": "img/iconos/granja.webp",
+      "ids": [
+        53
+      ]
+    }
+  ]
+}

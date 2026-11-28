@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "descripcion": "Prompt 07E: carteles del botón «Programación» y tiras de fotos de los paneles de categoría.",
+    "fuente": "Documento de ajustes del profesor (auditoria/aportes/ajustes_profesor.docx): image17 a image20.",
+    "credito": "documento de ajustes del profesor",
+    "nota_alt": "El texto alternativo transcribe el texto de cada cartel tal como aparece (mayúsculas normalizadas), revisado contra la imagen. Lo que no se lee con seguridad va como «[ilegible]». Se omiten logos y la leyenda vertical «Vigilado Supersubsidio».",
+    "estado": "aportado"
+  },
+  "programacion": {
+    "titulo": "Programación",
+    "carteles": ["gimnasio-consota-horarios", "la-noche-es-tuya", "secretos-del-cafe"]
+  },
+  "carteles": {
+    "gimnasio-consota-horarios": {
+      "titulo": "Nuevos horarios Gimnasio Consotá",
+      "imagen": "img/programacion/gimnasio-consota-horarios.webp",
+      "miniatura": "img/programacion/gimnasio-consota-horarios-480.webp",
+      "ancho": 597,
+      "alto": 746,
+      "origen": "image17.jpeg",
+      "alt": "Cartel: Nuevos horarios Gimnasio Consotá. Martes a sábado: 7:00 am a 9:00 pm. Domingos y festivos: 7:00 am a 6:00 pm. Actividades especiales: martes a viernes: 4:30 pm; sábados y domingos: 7:00 am. Parque Consotá."
+    },
+    "la-noche-es-tuya": {
+      "titulo": "La noche es tuya",
+      "imagen": "img/programacion/la-noche-es-tuya.webp",
+      "miniatura": "img/programacion/la-noche-es-tuya-480.webp",
+      "ancho": 487,
+      "alto": 774,
+      "origen": "image18.jpeg",
+      "alt": "Cartel: La noche es tuya. Bolera. Café bar: martes a jueves y domingos: 1:00 P.M. - 10:00 P.M.; viernes y sábado: 12:00 M - 9:00 P.M. Café Consotá: martes a viernes: 12:00 M - 8:30 P.M.; sábados: 12:00 M - 10:00 P.M.; domingos: 9:00 A.M. - 8:30 P.M. Noches Pereiranas: teatro, circo y música en vivo; sábados: 7:00 P.M. Zonas de relajación: sauna, turco y jacuzzi; martes, miércoles y domingo: 10:00 A.M. - 6:00 P.M.; jueves a sábado: 9:00 A.M. - 9:00 P.M. Ingreso al parque de jueves a domingo y festivos después de las [ilegible] P.M.: 100% subsidiado A y B y 100% de descuento categoría C. Parque Consotá."
+    },
+    "secretos-del-cafe": {
+      "titulo": "¡Descubre los secretos del café desde su origen!",
+      "imagen": "img/programacion/secretos-del-cafe.webp",
+      "miniatura": "img/programacion/secretos-del-cafe-480.webp",
+      "ancho": 463,
+      "alto": 823,
+      "origen": "image19.jpeg",
+      "alt": "Cartel: ¡Descubre los secretos del café desde su origen! Si estás alojado en el Parque Consotá, podrás disfrutar de una experiencia cafetera única en nuestra finca. Vive la Triada del café, una actividad sensorial donde aprenderás a diferenciar aromas, sabores y calidades. Ven los días sábados: desde las 10:00 am a 2:00 pm. ¡Prepárate para despertar tus sentidos! Previa inscripción por parte de huéspedes en la recepción del alojamiento y el cupo máximo es de 12 personas por horario. Parque Consotá.",
+      "pie": "Esta actividad se hace en la Granja de Noé.",
+      "lugar": 53
+    },
+    "siempre-vigilantes": {
+      "titulo": "Siempre vigilantes",
+      "imagen": "img/programacion/siempre-vigilantes.webp",
+      "miniatura": "img/programacion/siempre-vigilantes-480.webp",
+      "ancho": 1307,
+      "alto": 1600,
+      "origen": "image20.jpeg",
+      "alt": "Cartel: Tu seguridad es nuestra prioridad. Siempre vigilantes. Nuestro equipo de salvavidas está siempre atento para que disfrutes con tranquilidad nuestro complejo acuático. Piscinas infantiles: senderos de agua, acuáticas, honguito, niños principal. Adultos: gemelas, olas, toboganes, río lento, semiolímpica. Horarios: lunes a jueves: 9 a.m. - 3:50 p.m.; viernes a domingos y festivos: 9 A.M. - 4:50 P.M.; alojamientos (privadas): 10 a.m. - 7 p.m. Parque Consotá."
+    }
+  },
+  "tiras": {
+    "alojamiento": [{ "lugar": 4 }, { "lugar": 7 }, { "lugar": 43 }, { "lugar": 45 }],
+    "gastronomia": [{ "lugar": 26 }, { "lugar": 33 }, { "lugar": 38 }, { "lugar": 44 }, { "lugar": 51 }],
+    "piscinas": [{ "cartel": "siempre-vigilantes" }, { "lugar": 57 }],
+    "sendero": [{ "lugar": 37 }],
+    "granja": [{ "lugar": 53 }]
+  }
+}

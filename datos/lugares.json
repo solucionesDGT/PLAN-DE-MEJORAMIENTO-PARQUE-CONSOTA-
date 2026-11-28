@@ -1,0 +1,1478 @@
+{
+  "meta": {
+    "titulo": "Puntos del mapa general del Parque Consotá",
+    "fuente": "fuentes/mapa-parque-consota.pdf, página 1 (leyenda y etiquetas numeradas)",
+    "imagen": {
+      "2400": "img/mapa-general-2400.webp",
+      "1200": "img/mapa-general-1200.webp"
+    },
+    "coordenadas": "x, y en % del ancho y alto de la página 1 del PDF, origen arriba a la izquierda. No son GPS ni metros. Imagen sin recorte: los % aplican directo sobre la imagen.",
+    "origen_ruta": 7,
+    "total_puntos": 59,
+    "total_marcadores": 61,
+    "valores_estado": [
+      "verificado",
+      "aportado",
+      "estimado",
+      "pendiente"
+    ],
+    "nota_aportado": "«aportado»: dato entregado por una colaboradora (imagenesmapa.docx), integrado tal cual; no es información oficial verificada del parque.",
+    "generado": "2026-11-26"
+  },
+  "lugares": [
+    {
+      "id": 1,
+      "nombre": "Parqueadero",
+      "categoria": "otros",
+      "categoria_propuesta": "Servicios",
+      "x": 21.25,
+      "y": 43.61,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 1,
+      "nombre": "Parqueadero",
+      "categoria": "otros",
+      "categoria_propuesta": "Servicios",
+      "x": 26.15,
+      "y": 54.88,
+      "instancia": 2,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 2,
+      "nombre": "Taquillas de ingreso",
+      "categoria": "otros",
+      "categoria_propuesta": "Servicios",
+      "x": 30.38,
+      "y": 52.26,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 3,
+      "nombre": "Recepción alojamiento",
+      "categoria": "alojamiento",
+      "categoria_propuesta": "Alojamiento",
+      "x": 26.9,
+      "y": 51.77,
+      "instancia": 1,
+      "descripcion": "Punto de llegada de los huéspedes del alojamiento. Es una casa de estilo campestre ubicada junto al Parqueadero y las Taquillas de ingreso, cerca de las Cabañas Caracolillo.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      },
+      "oculto": true,
+      "oculto_nota": "Desactivado por ahora a pedido del estudiante (2026-11-28): no se muestra en el mapa, la lista ni la leyenda. Para volver a mostrarlo, quitar «oculto»."
+    },
+    {
+      "id": 4,
+      "nombre": "Cabañas Caracolillo",
+      "categoria": "alojamiento",
+      "categoria_propuesta": "Alojamiento",
+      "x": 20.27,
+      "y": 50.61,
+      "instancia": 1,
+      "descripcion": "Cabañas ideales para grupos grandes o familias que buscan conexión al aire libre con total comodidad.",
+      "foto": "img/lugares/04-cabanas-caracolillo.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "aportado",
+        "foto": "aportado",
+        "actividades": "aportado"
+      },
+      "foto_miniatura": "img/lugares/04-cabanas-caracolillo-480.webp",
+      "foto_fuente": "imagenesmapa.docx – aportado por colaboradora",
+      "fuente_aporte": "imagenesmapa.docx – aportado por colaboradora",
+      "actividades": {
+        "titulo": "Actividades para huéspedes",
+        "subtitulo": "Actividades para huéspedes alojados en Parque Consotá",
+        "dias": [
+          {
+            "dia": "Sábados",
+            "filas": [
+              {
+                "hora": "11:00 a. m.",
+                "actividad": "Rumbaterapia",
+                "lugar": "Tarima Aux"
+              },
+              {
+                "hora": "11:00 a. m. – 2:00 p. m. – 4:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de Memoria Indígena",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. a 6:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de la Guadua, Mitos y Leyendas",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. – 10:30 a. m. – 1:30 p. m. – 2:30 p. m.",
+                "actividad": "Recorrido guiado",
+                "lugar": "Granja de Noé"
+              },
+              {
+                "hora": "5:00 p. m.",
+                "actividad": "Aquafitness",
+                "lugar": "Piscina Caracolillo"
+              },
+              {
+                "hora": "7:00 p. m.",
+                "actividad": "Noches Pereiranas",
+                "lugar": "Consotá Café"
+              },
+              {
+                "hora": "10:00 a. m. y 11:00 a. m. – 1:00 p. m. a 4:00 p. m. (cada hora)",
+                "actividad": "Recorrido en Chiva",
+                "lugar": "—"
+              }
+            ]
+          },
+          {
+            "dia": "Domingos y festivos",
+            "filas": [
+              {
+                "hora": "9:00 a. m. – 11:00 a. m. – 2:00 p. m. – 4:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de Memoria Indígena",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. a 4:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de la Guadua, Mitos y Leyendas",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. – 10:30 a. m. – 1:30 p. m. – 2:30 p. m.",
+                "actividad": "Recorrido guiado",
+                "lugar": "Granja de Noé"
+              },
+              {
+                "hora": "11:00 a. m.",
+                "actividad": "Rumbaterapia",
+                "lugar": "Tarima Aux"
+              },
+              {
+                "hora": "2:00 p. m.",
+                "actividad": "Rumbaterapia",
+                "lugar": "Zona de olas"
+              },
+              {
+                "hora": "2:00 p. m.",
+                "actividad": "Historias de un pueblito llamado café",
+                "lugar": "Pereira Antigua"
+              },
+              {
+                "hora": "10:00 a. m. y 11:00 a. m. – 1:00 p. m. a 4:00 p. m. (cada hora)",
+                "actividad": "Recorrido en Chiva",
+                "lugar": "—"
+              }
+            ]
+          }
+        ],
+        "nota": "* Aplica términos y condiciones.",
+        "fuente": ""
+      }
+    },
+    {
+      "id": 5,
+      "nombre": "Spa",
+      "categoria": "otros",
+      "categoria_propuesta": "Bienestar",
+      "x": 16.83,
+      "y": 47.93,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 6,
+      "nombre": "Auditorio Golondrina",
+      "categoria": "otros",
+      "categoria_propuesta": "Eventos / auditorios",
+      "x": 20.46,
+      "y": 46.31,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 7,
+      "nombre": "Hotel Chapola",
+      "categoria": "alojamiento",
+      "categoria_propuesta": "Alojamiento",
+      "x": 23.96,
+      "y": 46.58,
+      "instancia": 1,
+      "descripcion": "Disfruta de una estancia cómoda, rodeada de naturaleza. Ideal para parejas, viajeros y grupos de trabajo.",
+      "foto": "img/lugares/07-hotel-chapola.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "aportado",
+        "foto": "aportado",
+        "detalles": "aportado",
+        "actividades": "aportado"
+      },
+      "foto_miniatura": "img/lugares/07-hotel-chapola-480.webp",
+      "foto_fuente": "imagenesmapa.docx – aportado por colaboradora",
+      "detalles": [
+        "Acomodación individual, doble y triple"
+      ],
+      "fuente_aporte": "imagenesmapa.docx – aportado por colaboradora",
+      "actividades": {
+        "titulo": "Actividades para huéspedes",
+        "subtitulo": "Actividades para huéspedes alojados en Parque Consotá",
+        "dias": [
+          {
+            "dia": "Sábados",
+            "filas": [
+              {
+                "hora": "11:00 a. m.",
+                "actividad": "Rumbaterapia",
+                "lugar": "Tarima Aux"
+              },
+              {
+                "hora": "11:00 a. m. – 2:00 p. m. – 4:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de Memoria Indígena",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. a 6:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de la Guadua, Mitos y Leyendas",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. – 10:30 a. m. – 1:30 p. m. – 2:30 p. m.",
+                "actividad": "Recorrido guiado",
+                "lugar": "Granja de Noé"
+              },
+              {
+                "hora": "5:00 p. m.",
+                "actividad": "Aquafitness",
+                "lugar": "Piscina Caracolillo"
+              },
+              {
+                "hora": "7:00 p. m.",
+                "actividad": "Noches Pereiranas",
+                "lugar": "Consotá Café"
+              },
+              {
+                "hora": "10:00 a. m. y 11:00 a. m. – 1:00 p. m. a 4:00 p. m. (cada hora)",
+                "actividad": "Recorrido en Chiva",
+                "lugar": "—"
+              }
+            ]
+          },
+          {
+            "dia": "Domingos y festivos",
+            "filas": [
+              {
+                "hora": "9:00 a. m. – 11:00 a. m. – 2:00 p. m. – 4:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de Memoria Indígena",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. a 4:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de la Guadua, Mitos y Leyendas",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. – 10:30 a. m. – 1:30 p. m. – 2:30 p. m.",
+                "actividad": "Recorrido guiado",
+                "lugar": "Granja de Noé"
+              },
+              {
+                "hora": "11:00 a. m.",
+                "actividad": "Rumbaterapia",
+                "lugar": "Tarima Aux"
+              },
+              {
+                "hora": "2:00 p. m.",
+                "actividad": "Rumbaterapia",
+                "lugar": "Zona de olas"
+              },
+              {
+                "hora": "2:00 p. m.",
+                "actividad": "Historias de un pueblito llamado café",
+                "lugar": "Pereira Antigua"
+              },
+              {
+                "hora": "10:00 a. m. y 11:00 a. m. – 1:00 p. m. a 4:00 p. m. (cada hora)",
+                "actividad": "Recorrido en Chiva",
+                "lugar": "—"
+              }
+            ]
+          }
+        ],
+        "nota": "* Aplica términos y condiciones.",
+        "fuente": ""
+      }
+    },
+    {
+      "id": 8,
+      "nombre": "Cancha de fútbol zona 3",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 12.77,
+      "y": 45.18,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 9,
+      "nombre": "Cancha de fútbol 8",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 17.75,
+      "y": 41.07,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 10,
+      "nombre": "Pista de patinaje",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 23.63,
+      "y": 36.26,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 11,
+      "nombre": "Piscina semiolímpica",
+      "categoria": "piscinas",
+      "categoria_propuesta": "Piscinas y toboganes",
+      "x": 30.85,
+      "y": 40.1,
+      "instancia": 1,
+      "descripcion": "Piscina rectangular de gran tamaño, pensada para nadar. Queda cerca del Hotel Chapola, la Pista de patinaje y el Muro de escalar.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 12,
+      "nombre": "Muro de escalar",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 30.07,
+      "y": 34.29,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 13,
+      "nombre": "Cancha tenis de campo",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 34.32,
+      "y": 33.26,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 14,
+      "nombre": "Cancha de volley playa",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 36.76,
+      "y": 32.45,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 15,
+      "nombre": "Atracciones acúaticas",
+      "categoria": "piscinas",
+      "categoria_propuesta": "Piscinas y toboganes",
+      "x": 38.33,
+      "y": 34.59,
+      "instancia": 1,
+      "descripcion": "Complejo de piscinas de formas redondeadas con juegos de agua. Está cerca de la Cancha tenis de campo, la Cancha de volley playa y el Auditorio Barranquero.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 16,
+      "nombre": "Auditorio Barranquero",
+      "categoria": "otros",
+      "categoria_propuesta": "Eventos / auditorios",
+      "x": 39.42,
+      "y": 38.58,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 17,
+      "nombre": "Alquiler de bicicletas",
+      "categoria": "otros",
+      "categoria_propuesta": "Servicios",
+      "x": 43.23,
+      "y": 37.91,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 18,
+      "nombre": "Cancha múltiple",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 43.59,
+      "y": 35.91,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 19,
+      "nombre": "Polideportivo",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 46.58,
+      "y": 36.15,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 20,
+      "nombre": "Bolera",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 42.83,
+      "y": 32.83,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 21,
+      "nombre": "Zona tenis de mesa",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 46.25,
+      "y": 30.42,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 22,
+      "nombre": "Canchas sintéticas",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 48.1,
+      "y": 29.86,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 22,
+      "nombre": "Canchas sintéticas",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 51.51,
+      "y": 33.42,
+      "instancia": 2,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 23,
+      "nombre": "Auditorio Colibrí",
+      "categoria": "otros",
+      "categoria_propuesta": "Eventos / auditorios",
+      "x": 50.06,
+      "y": 36.72,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 24,
+      "nombre": "Tarima auxiliar",
+      "categoria": "otros",
+      "categoria_propuesta": "Eventos / auditorios",
+      "x": 51.57,
+      "y": 35.99,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 25,
+      "nombre": "Minimercado",
+      "categoria": "otros",
+      "categoria_propuesta": "Gastronomía (por confirmar)",
+      "x": 53.47,
+      "y": 38.96,
+      "instancia": 1,
+      "descripcion": "Local pequeño con toldo de rayas rojas y blancas, cerca del Auditorio Colibrí y la Tarima auxiliar. Por su nombre, sería una tienda de productos básicos. Categoría por confirmar.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 26,
+      "nombre": "Restaurante Pio",
+      "categoria": "gastronomia",
+      "categoria_propuesta": "Gastronomía",
+      "x": 53.3,
+      "y": 30.94,
+      "instancia": 1,
+      "descripcion": "Restaurante identificado con la figura de un pollito en la fachada. Se ubica junto a las Canchas sintéticas y cerca de la Cancha principal de fútbol.",
+      "foto": "img/lugares/26-restaurante-pio.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "aportado"
+      },
+      "foto_miniatura": "img/lugares/26-restaurante-pio-480.webp",
+      "foto_fuente": ""
+    },
+    {
+      "id": 27,
+      "nombre": "Restaurante Picando",
+      "categoria": "gastronomia",
+      "categoria_propuesta": "Gastronomía",
+      "x": 57.89,
+      "y": 29.72,
+      "instancia": 1,
+      "descripcion": "Local pequeño con el letrero «Picando», al lado de la vía interna y frente a la Cancha principal de fútbol. Es una opción de comida cercana a las zonas deportivas.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 28,
+      "nombre": "Cancha principal de fútbol",
+      "categoria": "otros",
+      "categoria_propuesta": "Deportes y recreación",
+      "x": 52.52,
+      "y": 26.59,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 29,
+      "nombre": "Consotá Café",
+      "categoria": "gastronomia",
+      "categoria_propuesta": "Gastronomía",
+      "x": 59.8,
+      "y": 35.42,
+      "instancia": 1,
+      "descripcion": "Cafetería de madera con el letrero «Consotá», junto a la vía interna y cerca del lago central. Queda cerca del Restaurante Picando y del Módulo Artístico.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 30,
+      "nombre": "Módulo Artístico",
+      "categoria": "otros",
+      "categoria_propuesta": "Eventos / auditorios",
+      "x": 65.96,
+      "y": 31.02,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 31,
+      "nombre": "Zona de juegos infantiles",
+      "categoria": "otros",
+      "categoria_propuesta": "Otros atractivos",
+      "x": 66.57,
+      "y": 28.67,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 32,
+      "nombre": "Concha acústica",
+      "categoria": "otros",
+      "categoria_propuesta": "Eventos / auditorios",
+      "x": 61.0,
+      "y": 25.29,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 33,
+      "nombre": "Restaurante Zasonao",
+      "categoria": "gastronomia",
+      "categoria_propuesta": "Gastronomía",
+      "x": 61.39,
+      "y": 23.02,
+      "instancia": 1,
+      "descripcion": "Restaurante de techo naranja con el letrero «Zasonao», en el sector de piscinas de la parte superior del mapa. Está junto a la Administración y cerca de la Piscina infantil.",
+      "foto": "img/lugares/33-restaurante-zasonao.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "aportado"
+      },
+      "foto_miniatura": "img/lugares/33-restaurante-zasonao-480.webp",
+      "foto_fuente": ""
+    },
+    {
+      "id": 34,
+      "nombre": "Administración",
+      "categoria": "otros",
+      "categoria_propuesta": "Servicios",
+      "x": 60.19,
+      "y": 21.94,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 35,
+      "nombre": "Piscinas gemelas para adultos",
+      "categoria": "piscinas",
+      "categoria_propuesta": "Piscinas y toboganes",
+      "x": 62.57,
+      "y": 16.81,
+      "instancia": 1,
+      "descripcion": "Dos piscinas rectangulares iguales, una al lado de la otra, destinadas a adultos. Están en la parte superior del mapa, cerca del Restaurante El Montañerito y del Restaurante Zasonao.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 36,
+      "nombre": "Zona de Fiambre",
+      "categoria": "gastronomia",
+      "categoria_propuesta": "Gastronomía",
+      "x": 56.35,
+      "y": 16.29,
+      "instancia": 1,
+      "descripcion": "Construcción de techo café en la parte superior del mapa, cerca de las Piscinas gemelas para adultos. Su nombre alude al fiambre, comida tradicional de paseo; el uso exacto está por confirmar.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 37,
+      "nombre": "Entrada Sendero de la Memoria Indígena",
+      "categoria": "sendero",
+      "categoria_propuesta": "Sendero de la Memoria Indígena",
+      "x": 67.58,
+      "y": 14.37,
+      "instancia": 1,
+      "descripcion": "Descubre en 45 minutos el legado de los pueblos indígenas de Colombia: muiscas, wayuu, tayrona, Tierradentro, San Agustín y quimbaya. Conoce sus tradiciones, creencias y conexión con la naturaleza a través de un recorrido con señalética en español e inglés.",
+      "foto": "img/lugares/37-sendero-memoria-indigena.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "aportado",
+        "foto": "aportado",
+        "detalles": "aportado"
+      },
+      "foto_miniatura": "img/lugares/37-sendero-memoria-indigena-480.webp",
+      "foto_fuente": "",
+      "fuente_aporte": "",
+      "detalles": [
+        "Recorrido incluido en la tarifa de ingreso."
+      ]
+    },
+    {
+      "id": 38,
+      "nombre": "Restaurante El Montañerito",
+      "categoria": "gastronomia",
+      "categoria_propuesta": "Gastronomía",
+      "x": 66.38,
+      "y": 17.51,
+      "instancia": 1,
+      "descripcion": "En el restaurante El Montañerito encontrarás platos típicos como frijoles y asados para compartir en familia de un rico almuerzo; queda ubicado junto a la entrada del Parque de la Memoria Indígena.",
+      "foto": "img/lugares/38-restaurante-el-montanerito.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "aportado",
+        "foto": "aportado",
+        "menu": "aportado"
+      },
+      "foto_miniatura": "img/lugares/38-restaurante-el-montanerito-480.webp",
+      "foto_fuente": "",
+      "fuente_aporte": "",
+      "menu": {
+        "titulo": "Menú – platos principales recomendados",
+        "platos": [
+          {
+            "nombre": "Bandeja de la Tierrita",
+            "precio": "$37.000",
+            "codigo": "276"
+          },
+          {
+            "nombre": "Montañerito + Sirope",
+            "precio": "$32.000",
+            "codigo": "303"
+          },
+          {
+            "nombre": "Chorizo Santarrosano",
+            "precio": "$20.000",
+            "codigo": "300"
+          },
+          {
+            "nombre": "Menú Infantil Montañerito",
+            "precio": "$24.000",
+            "codigo": "880"
+          }
+        ],
+        "nota": ""
+      }
+    },
+    {
+      "id": 39,
+      "nombre": "Sauna y turco",
+      "categoria": "otros",
+      "categoria_propuesta": "Bienestar (por confirmar en piscinas)",
+      "x": 66.99,
+      "y": 21.18,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 40,
+      "nombre": "Piscina infantil",
+      "categoria": "piscinas",
+      "categoria_propuesta": "Piscinas y toboganes",
+      "x": 66.18,
+      "y": 22.8,
+      "instancia": 1,
+      "descripcion": "Piscina pequeña pensada para niños, junto al Restaurante Zasonao. Queda cerca de la Enfermería y del Sauna y turco.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 41,
+      "nombre": "Taquilla de servicios",
+      "categoria": "otros",
+      "categoria_propuesta": "Servicios",
+      "x": 67.16,
+      "y": 24.02,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 42,
+      "nombre": "Enfermería",
+      "categoria": "otros",
+      "categoria_propuesta": "Servicios",
+      "x": 65.01,
+      "y": 24.7,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 43,
+      "nombre": "Recepción Cabañas Consotá",
+      "categoria": "alojamiento",
+      "categoria_propuesta": "Alojamiento",
+      "x": 70.94,
+      "y": 23.8,
+      "instancia": 1,
+      "descripcion": "Punto de atención para los huéspedes de las Cabañas Consotá. Es una construcción pequeña junto a la vía interna, al lado del Restaurante Cacique Consotá.",
+      "foto": "img/lugares/43-recepcion-cabanas-consota.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "aportado"
+      },
+      "foto_miniatura": "img/lugares/43-recepcion-cabanas-consota-480.webp",
+      "foto_fuente": "aportada por el estudiante"
+    },
+    {
+      "id": 44,
+      "nombre": "Restaurante Cacique Consotá",
+      "categoria": "gastronomia",
+      "categoria_propuesta": "Gastronomía",
+      "x": 72.56,
+      "y": 22.62,
+      "instancia": 1,
+      "descripcion": "Un espacio para disfrutar con calma los sabores de nuestra tradición. El restaurante Cacique ofrece platos a la carta, ideales para quienes buscan una experiencia gastronómica tranquila y familiar durante su visita al Parque Consotá. Ubicado en el segundo piso, al ingreso de Cabañas Consotá, es el lugar perfecto para hacer una pausa, compartir en familia y recargar energía antes de continuar recorriendo el parque.",
+      "foto": "img/lugares/44-restaurante-cacique-consota.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "aportado",
+        "foto": "aportado"
+      },
+      "foto_miniatura": "img/lugares/44-restaurante-cacique-consota-480.webp",
+      "foto_fuente": "imagenesmapa.docx – aportado por colaboradora",
+      "fuente_aporte": "imagenesmapa.docx – aportado por colaboradora"
+    },
+    {
+      "id": 45,
+      "nombre": "Cabañas Consotá",
+      "categoria": "alojamiento",
+      "categoria_propuesta": "Alojamiento",
+      "x": 72.65,
+      "y": 19.32,
+      "instancia": 1,
+      "descripcion": "Nuestro alojamiento más exclusivo para disfrutar con tu pareja o tu familia de un entorno tranquilo y privado, sin dejar de disfrutar de todos nuestros atractivos de Parque Consotá.",
+      "foto": "img/lugares/45-cabanas-consota.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "aportado",
+        "foto": "aportado",
+        "actividades": "aportado"
+      },
+      "foto_miniatura": "img/lugares/45-cabanas-consota-480.webp",
+      "foto_fuente": "imagenesmapa.docx – aportado por colaboradora",
+      "fuente_aporte": "imagenesmapa.docx – aportado por colaboradora",
+      "actividades": {
+        "titulo": "Actividades para huéspedes",
+        "subtitulo": "Actividades para huéspedes alojados en Parque Consotá",
+        "dias": [
+          {
+            "dia": "Sábados",
+            "filas": [
+              {
+                "hora": "11:00 a. m.",
+                "actividad": "Rumbaterapia",
+                "lugar": "Tarima Aux"
+              },
+              {
+                "hora": "11:00 a. m. – 2:00 p. m. – 4:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de Memoria Indígena",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. a 6:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de la Guadua, Mitos y Leyendas",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. – 10:30 a. m. – 1:30 p. m. – 2:30 p. m.",
+                "actividad": "Recorrido guiado",
+                "lugar": "Granja de Noé"
+              },
+              {
+                "hora": "5:00 p. m.",
+                "actividad": "Aquafitness",
+                "lugar": "Piscina Caracolillo"
+              },
+              {
+                "hora": "7:00 p. m.",
+                "actividad": "Noches Pereiranas",
+                "lugar": "Consotá Café"
+              },
+              {
+                "hora": "10:00 a. m. y 11:00 a. m. – 1:00 p. m. a 4:00 p. m. (cada hora)",
+                "actividad": "Recorrido en Chiva",
+                "lugar": "—"
+              }
+            ]
+          },
+          {
+            "dia": "Domingos y festivos",
+            "filas": [
+              {
+                "hora": "9:00 a. m. – 11:00 a. m. – 2:00 p. m. – 4:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de Memoria Indígena",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. a 4:00 p. m.",
+                "actividad": "Recorrido guiado: Sendero de la Guadua, Mitos y Leyendas",
+                "lugar": "—"
+              },
+              {
+                "hora": "9:00 a. m. – 10:30 a. m. – 1:30 p. m. – 2:30 p. m.",
+                "actividad": "Recorrido guiado",
+                "lugar": "Granja de Noé"
+              },
+              {
+                "hora": "11:00 a. m.",
+                "actividad": "Rumbaterapia",
+                "lugar": "Tarima Aux"
+              },
+              {
+                "hora": "2:00 p. m.",
+                "actividad": "Rumbaterapia",
+                "lugar": "Zona de olas"
+              },
+              {
+                "hora": "2:00 p. m.",
+                "actividad": "Historias de un pueblito llamado café",
+                "lugar": "Pereira Antigua"
+              },
+              {
+                "hora": "10:00 a. m. y 11:00 a. m. – 1:00 p. m. a 4:00 p. m. (cada hora)",
+                "actividad": "Recorrido en Chiva",
+                "lugar": "—"
+              }
+            ]
+          }
+        ],
+        "nota": "* Aplica términos y condiciones.",
+        "fuente": ""
+      }
+    },
+    {
+      "id": 46,
+      "nombre": "Liceo Bilingüe Educa",
+      "categoria": "otros",
+      "categoria_propuesta": "Otros atractivos",
+      "x": 75.11,
+      "y": 27.83,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 47,
+      "nombre": "Lagos de pesca",
+      "categoria": "otros",
+      "categoria_propuesta": "Naturaleza / senderos",
+      "x": 72.68,
+      "y": 28.97,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 48,
+      "nombre": "Restaurante Lagos",
+      "categoria": "gastronomia",
+      "categoria_propuesta": "Gastronomía",
+      "x": 73.04,
+      "y": 34.4,
+      "instancia": 1,
+      "descripcion": "Restaurante con el letrero «Lagos», a la orilla de los Lagos de pesca. Queda cerca de la Réplica de Pereira antigua y de la Fonda.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 49,
+      "nombre": "Réplica de Pereira antigua",
+      "categoria": "otros",
+      "categoria_propuesta": "Otros atractivos",
+      "x": 78.64,
+      "y": 35.53,
+      "instancia": 1,
+      "descripcion": "Vive una experiencia llena de historias, personajes y costumbres del Eje Cafetero. Descubre nuestras raíces, disfruta en familia y reconéctate con la cultura que nos identifica.",
+      "foto": "img/lugares/49-replica-pereira-antigua.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "aportado",
+        "foto": "aportado",
+        "horarios": "aportado"
+      },
+      "foto_miniatura": "img/lugares/49-replica-pereira-antigua-480.webp",
+      "foto_fuente": "imagenesmapa.docx – aportado por colaboradora",
+      "horarios": [
+        {
+          "dias": "Sábado",
+          "hora": "7:00 p. m. – 8:00 p. m.",
+          "actividad": "Show Consotá – Pereira Antigua"
+        },
+        {
+          "dias": "Domingos y festivos",
+          "hora": "3:30 p. m. – 4:30 p. m.",
+          "actividad": "Show Consotá – Pereira Antigua"
+        }
+      ],
+      "horarios_titulo": "Programación",
+      "fuente_aporte": "imagenesmapa.docx – aportado por colaboradora"
+    },
+    {
+      "id": 50,
+      "nombre": "Fonda",
+      "categoria": "otros",
+      "categoria_propuesta": "Gastronomía (por confirmar)",
+      "x": 73.1,
+      "y": 38.31,
+      "instancia": 1,
+      "descripcion": "Edificio blanco de dos pisos con balcones, de estilo tradicional. Queda cerca de los Lagos de pesca, el Restaurante Lagos y la Réplica de Pereira antigua. Categoría por confirmar.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 51,
+      "nombre": "Restaurante Don Noé",
+      "categoria": "gastronomia",
+      "categoria_propuesta": "Gastronomía",
+      "x": 58.2,
+      "y": 44.56,
+      "instancia": 1,
+      "descripcion": "El restaurante Don Noé ofrece platos tradicionales como sudado de pollo, sancocho de pollo, entre otros.",
+      "foto": "img/lugares/51-restaurante-don-noe.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "aportado",
+        "foto": "aportado"
+      },
+      "foto_miniatura": "img/lugares/51-restaurante-don-noe-480.webp",
+      "foto_fuente": "",
+      "fuente_aporte": ""
+    },
+    {
+      "id": 52,
+      "nombre": "Trapiche",
+      "categoria": "otros",
+      "categoria_propuesta": "Granja de Noé (entorno, por confirmar)",
+      "x": 65.87,
+      "y": 45.26,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 53,
+      "nombre": "Granja de Noé",
+      "categoria": "granja",
+      "categoria_propuesta": "Granja de Noé",
+      "x": 64.56,
+      "y": 46.72,
+      "instancia": 1,
+      "descripcion": "Un espacio mágico donde aprender se convierte en una aventura llena de experiencias, juegos y conexión con la naturaleza. Disfruta de una estancia cómoda, rodeada de naturaleza. Ideal para parejas, viajeros y grupos de trabajo.",
+      "foto": "img/lugares/53-granja-de-noe.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "aportado",
+        "foto": "aportado"
+      },
+      "foto_miniatura": "img/lugares/53-granja-de-noe-480.webp",
+      "foto_fuente": "",
+      "fuente_aporte": ""
+    },
+    {
+      "id": 54,
+      "nombre": "Auditorio Faisán",
+      "categoria": "otros",
+      "categoria_propuesta": "Eventos / auditorios",
+      "x": 56.08,
+      "y": 47.61,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 55,
+      "nombre": "Piscina de olas",
+      "categoria": "piscinas",
+      "categoria_propuesta": "Piscinas y toboganes",
+      "x": 51.46,
+      "y": 52.63,
+      "instancia": 1,
+      "descripcion": "Piscina amplia en forma de abanico; su nombre indica que tiene oleaje. Está en la parte inferior del mapa, junto a la Piscina para niños y el Tobogán y río lento.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 56,
+      "nombre": "Piscina para niños",
+      "categoria": "piscinas",
+      "categoria_propuesta": "Piscinas y toboganes",
+      "x": 49.05,
+      "y": 54.31,
+      "instancia": 1,
+      "descripcion": "Piscina redonda y pequeña para niños, ubicada entre el Tobogán y río lento y la Piscina de olas, cerca del Coliseo Guaduales.",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 57,
+      "nombre": "Tobogán y río lento",
+      "categoria": "piscinas",
+      "categoria_propuesta": "Piscinas y toboganes",
+      "x": 46.98,
+      "y": 54.9,
+      "instancia": 1,
+      "descripcion": "Tobogán alto en espiral rodeado por un canal en curva, el río lento. Hace parte del sector de piscinas de la parte inferior del mapa, junto a la Piscina para niños.",
+      "foto": "img/lugares/57-tobogan-y-rio-lento.webp",
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "verificado",
+        "descripcion": "estimado",
+        "foto": "aportado",
+        "aviso": "aportado"
+      },
+      "aviso": "Fuera de servicio – en mantenimiento",
+      "fuente_aporte": "imagenesmapa.docx – aportado por colaboradora",
+      "foto_miniatura": "img/lugares/57-tobogan-y-rio-lento-480.webp",
+      "foto_fuente": ""
+    },
+    {
+      "id": 58,
+      "nombre": "Coliseo Guaduales",
+      "categoria": "otros",
+      "categoria_propuesta": "Eventos / auditorios",
+      "x": 43.67,
+      "y": 52.45,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    },
+    {
+      "id": 59,
+      "nombre": "Sendero de la Guadua, Mitos y Leyendas",
+      "categoria": "otros",
+      "categoria_propuesta": "Naturaleza / senderos",
+      "x": 43.59,
+      "y": 41.53,
+      "instancia": 1,
+      "descripcion": "",
+      "foto": null,
+      "estado": {
+        "nombre": "verificado",
+        "posicion": "verificado",
+        "categoria": "estimado",
+        "descripcion": "pendiente",
+        "foto": "pendiente"
+      }
+    }
+  ]
+}

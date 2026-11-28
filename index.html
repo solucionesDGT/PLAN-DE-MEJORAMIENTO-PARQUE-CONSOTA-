@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Parque Consotá — Mapa interactivo</title>
+  <meta name="description" content="Prototipo académico de mapa interactivo para los huéspedes del alojamiento Consotá y Caracolillo del Parque Consotá (Pereira).">
+  <meta name="theme-color" content="#1E5631">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="img/mapa-general-limpio-1200.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#mapa">Ir al mapa</a>
+
+  <header class="encabezado">
+    <h1>Parque Consotá — Mapa interactivo</h1>
+    <button type="button" class="boton-ayuda" id="btn-ayuda" aria-haspopup="dialog" aria-controls="leyenda"
+            aria-label="Ayuda y leyenda del mapa" title="Ayuda y leyenda">?</button>
+  </header>
+
+  <main id="principal" class="principal">
+    <!-- ================= Vista 1: mapa general ================= -->
+    <div id="vista-general" class="vista">
+      <nav id="categorias" class="barra-chips" aria-label="Categorías"></nav>
+
+      <div class="zona-mapa" id="zona-general">
+        <section id="mapa" class="mapa" aria-label="Mapa general del parque" tabindex="-1">
+          <!-- Los controles van antes del lienzo en el HTML para que el teclado llegue a ellos
+               antes que a los marcadores; su posición en pantalla no cambia (CSS absoluto). -->
+          <div class="controles" role="group" aria-label="Controles del mapa">
+            <button type="button" class="boton-control" id="btn-acercar" aria-label="Acercar" title="Acercar">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z"/></svg>
+            </button>
+            <button type="button" class="boton-control" id="btn-alejar" aria-label="Alejar" title="Alejar">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v2H5z"/></svg>
+            </button>
+            <button type="button" class="boton-control" id="btn-ver-todo" aria-label="Ver todo el mapa" title="Ver todo el mapa">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg>
+            </button>
+          </div>
+          <div id="lienzo" class="lienzo">
+            <img id="mapa-imagen" class="mapa-imagen" src="img/mapa-general-limpio-1200.webp"
+                 width="1200" height="1244" decoding="async" draggable="false"
+                 alt="Ilustración del mapa general del Parque Consotá; los números de los lugares se muestran encima como botones">
+            <svg id="capa-ruta" class="capa-ruta" viewBox="0 0 2400 2487" preserveAspectRatio="none"
+                 aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"></svg>
+            <svg id="capa-marcadores" class="capa-marcadores" viewBox="0 0 2400 2487"
+                 preserveAspectRatio="none" role="group" aria-label="Lugares del parque"
+                 xmlns="http://www.w3.org/2000/svg"></svg>
+            <svg id="capa-ruta-etiquetas" class="capa-ruta" viewBox="0 0 2400 2487" preserveAspectRatio="none"
+                 aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+
+          <div id="aviso" class="aviso" role="status" aria-live="polite">
+            <p id="aviso-texto">Cargando mapa…</p>
+          </div>
+        </section>
+
+        <section id="lista" class="panel-lista" aria-labelledby="lista-titulo" hidden></section>
+        <section id="panel-ruta" class="panel-ruta" hidden></section>
+        <section id="ficha"></section>
+      </div>
+    </div>
+
+    <!-- ================= Vista 2: Granja de Noé (detalle independiente) ================= -->
+    <div id="vista-granja" class="vista" hidden>
+      <div class="barra-granja">
+        <div class="granja-cabecera">
+          <button type="button" class="boton-volver" id="btn-volver">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6 4 12l6 6 1.4-1.4L7.8 13H20v-2H7.8l3.6-3.6z"/></svg>
+            <span>Volver al mapa general</span>
+          </button>
+          <h2 id="granja-titulo" tabindex="-1">Granja de Noé</h2>
+        </div>
+        <nav id="filtros-granja" class="barra-chips" aria-label="Filtros de la Granja"></nav>
+      </div>
+
+      <div class="zona-mapa" id="zona-granja">
+        <section id="mapa-granja" class="mapa" aria-label="Mapa de la Granja de Noé" tabindex="-1">
+          <!-- Los controles van antes del lienzo en el HTML para que el teclado llegue a ellos
+               antes que a los marcadores; su posición en pantalla no cambia (CSS absoluto). -->
+          <div class="controles" role="group" aria-label="Controles del mapa de la Granja">
+            <button type="button" class="boton-control" id="granja-acercar" aria-label="Acercar" title="Acercar">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z"/></svg>
+            </button>
+            <button type="button" class="boton-control" id="granja-alejar" aria-label="Alejar" title="Alejar">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v2H5z"/></svg>
+            </button>
+            <button type="button" class="boton-control" id="granja-ver-todo" aria-label="Ver toda la Granja" title="Ver toda la Granja">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg>
+            </button>
+          </div>
+          <div id="lienzo-granja" class="lienzo">
+            <img id="granja-imagen" class="mapa-imagen" width="1200" height="844" decoding="async" draggable="false"
+                 alt="Ilustración del mapa de la Granja de Noé; los números de sus 40 estaciones se muestran encima como botones">
+            <svg id="capa-granja" class="capa-marcadores capa-granja" viewBox="0 0 2400 1689"
+                 preserveAspectRatio="none" role="group" aria-label="Estaciones de la Granja de Noé"
+                 xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+
+          <div id="aviso-granja" class="aviso" role="status" aria-live="polite" hidden>
+            <p>Cargando la Granja…</p>
+          </div>
+        </section>
+
+        <section id="ficha-granja"></section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p>Prototipo académico — no es un canal oficial. Mapa: Comfamiliar Risaralda</p>
+  </footer>
+
+  <dialog id="leyenda" class="leyenda" aria-labelledby="leyenda-titulo"></dialog>
+  <dialog id="programacion" class="leyenda programacion" aria-labelledby="programacion-titulo"></dialog>
+  <dialog id="visor-cartel" class="visor-cartel" aria-labelledby="visor-titulo"></dialog>
+</body>
+</html>

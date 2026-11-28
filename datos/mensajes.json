@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "descripcion": "Mensajes de educación ambiental del prototipo (borrador para aprobación del estudiante).",
+    "limite_palabras": 25,
+    "estado_general": "estimado",
+    "nota_07B": "La colaboradora pidió conservar los mensajes de Alojamiento sin cambios (imagenesmapa.docx)."
+  },
+  "mensajes": [
+    {
+      "id": "energia",
+      "orden": 1,
+      "tema": "Ahorro de energía al salir de la habitación",
+      "texto": "Antes de salir de tu habitación, apaga las luces y desconecta los aparatos y cargadores que no estés usando. Ahorrar energía también cuida el parque.",
+      "obligatorio": true,
+      "aparece_en": {
+        "categorias": [
+          "alojamiento"
+        ],
+        "lugares": [
+          3,
+          4,
+          7,
+          43,
+          45
+        ],
+        "momento": "Al seleccionar un lugar de Alojamiento y al iniciar la ruta desde el Hotel Chapola (7)."
+      },
+      "estado": "estimado",
+      "aprobado_por_estudiante": "pendiente"
+    },
+    {
+      "id": "agua",
+      "orden": 2,
+      "tema": "Ahorro de agua",
+      "texto": "Dúchate rápido y cierra la llave mientras te enjabonas. Cada gota que ahorras ayuda a conservar los ríos y quebradas de la región.",
+      "obligatorio": false,
+      "aparece_en": {
+        "categorias": [
+          "piscinas"
+        ],
+        "lugares": [
+          11,
+          15,
+          35,
+          40,
+          55,
+          56,
+          57
+        ],
+        "momento": "Al seleccionar un lugar de Piscinas y toboganes."
+      },
+      "estado": "estimado",
+      "aprobado_por_estudiante": "pendiente"
+    },
+    {
+      "id": "residuos",
+      "orden": 3,
+      "tema": "Separación de residuos",
+      "texto": "Separa tus residuos en la caneca correcta: aprovechables, orgánicos y no aprovechables. Así facilitas el reciclaje y mantienes limpio el parque.",
+      "obligatorio": false,
+      "aparece_en": {
+        "categorias": [
+          "gastronomia"
+        ],
+        "lugares": [
+          26,
+          27,
+          29,
+          33,
+          36,
+          38,
+          44,
+          48,
+          51
+        ],
+        "momento": "Al seleccionar un lugar de Gastronomía."
+      },
+      "estado": "estimado",
+      "aprobado_por_estudiante": "pendiente"
+    },
+    {
+      "id": "entorno",
+      "orden": 4,
+      "tema": "Cuidado del entorno natural",
+      "texto": "Camina por los senderos señalados, respeta  las plantas y los animales. Disfruta la naturaleza sin dejar huella.",
+      "obligatorio": false,
+      "aparece_en": {
+        "categorias": [
+          "sendero"
+        ],
+        "lugares": [
+          37
+        ],
+        "momento": "Al seleccionar el Sendero de la Memoria Indígena."
+      },
+      "estado": "estimado",
+      "aprobado_por_estudiante": "pendiente",
+      "nota_cambio": "Prompt 07B: la Granja de Noé pasa a tener su propio mensaje aportado; este queda para el Sendero."
+    },
+    {
+      "id": "granja",
+      "orden": 5,
+      "tema": "Granja de Noé",
+      "texto": "Respeta su espacio, cuida su vida. ¡Sé un visitante responsable!",
+      "obligatorio": false,
+      "aparece_en": {
+        "categorias": [
+          "granja"
+        ],
+        "lugares": [
+          53
+        ],
+        "momento": "Al abrir la ficha de la Granja de Noé (53), al entrar en la vista de la Granja y al llegar al final de una ruta a la Granja."
+      },
+      "estado": "aportado",
+      "fuente": "imagenesmapa.docx – aportado por colaboradora",
+      "aprobado_por_estudiante": "pendiente"
+    }
+  ],
+  "informacion_general": [
+    {
+      "id": "ingreso",
+      "titulo": "Ingreso al parque",
+      "texto": "Ingreso al parque: tarifa según categoría de afiliación.",
+      "estado": "aportado",
+      "fuente": "imagenesmapa.docx – aportado por colaboradora"
+    }
+  ]
+}

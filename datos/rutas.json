@@ -1,0 +1,1319 @@
+{
+  "meta": {
+    "descripcion": "Rutas del prototipo: 3 a la Granja de Noé (selector «Salgo de:»), 3 de llegada desde las taquillas, Hotel Chapola → Restaurante Cacique (Prompt 07B), Hotel Chapola → Réplica de Pereira antigua y Cabañas Caracolillo → Piscina de olas (Prompt 07E).",
+    "coordenadas": "Puntos en % de la imagen del mapa general (mismo sistema que lugares.json).",
+    "valores_estado": [
+      "medido",
+      "aproximado",
+      "por confirmar"
+    ],
+    "origen_por_defecto": "7-53",
+    "advertencia": "El mapa no tiene escala ni norte: no se calculan metros ni minutos a partir del dibujo. Las cifras «medido» vienen de Google Maps (a pie); sus capturas están en auditoria/evidencias/ y no se publican.",
+    "generado": "2026-11-28"
+  },
+  "rutas": [
+    {
+      "id": "7-53",
+      "tipo": "granja",
+      "titulo": "Ruta a la Granja de Noé",
+      "origen": 7,
+      "origen_nombre": "Hotel Chapola",
+      "destino": 53,
+      "destino_nombre": "Granja de Noé",
+      "puntos": [
+        [
+          25.5,
+          47.22
+        ],
+        [
+          25.83,
+          46.9
+        ],
+        [
+          30.08,
+          46.98
+        ],
+        [
+          33.0,
+          44.17
+        ],
+        [
+          37.67,
+          40.55
+        ],
+        [
+          39.67,
+          39.9
+        ],
+        [
+          43.67,
+          39.18
+        ],
+        [
+          44.75,
+          38.78
+        ],
+        [
+          46.42,
+          38.78
+        ],
+        [
+          47.92,
+          40.39
+        ],
+        [
+          47.92,
+          41.75
+        ],
+        [
+          47.58,
+          42.56
+        ],
+        [
+          46.08,
+          43.77
+        ],
+        [
+          46.08,
+          45.53
+        ],
+        [
+          45.83,
+          46.1
+        ],
+        [
+          46.25,
+          46.5
+        ],
+        [
+          46.75,
+          49.96
+        ],
+        [
+          47.42,
+          50.68
+        ],
+        [
+          47.92,
+          50.76
+        ],
+        [
+          48.33,
+          51.17
+        ],
+        [
+          49.17,
+          51.33
+        ],
+        [
+          51.42,
+          50.76
+        ],
+        [
+          52.75,
+          50.04
+        ],
+        [
+          53.92,
+          48.99
+        ],
+        [
+          54.42,
+          48.99
+        ],
+        [
+          55.67,
+          48.03
+        ],
+        [
+          57.0,
+          47.87
+        ],
+        [
+          57.83,
+          48.11
+        ],
+        [
+          58.25,
+          48.51
+        ],
+        [
+          59.08,
+          48.51
+        ],
+        [
+          60.25,
+          47.39
+        ],
+        [
+          60.25,
+          46.74
+        ],
+        [
+          61.08,
+          46.34
+        ],
+        [
+          61.75,
+          45.7
+        ],
+        [
+          62.33,
+          45.7
+        ],
+        [
+          64.08,
+          47.3
+        ]
+      ],
+      "distancia_m": null,
+      "tiempo_min": null,
+      "estado": "por confirmar",
+      "metodo": null,
+      "fecha": null,
+      "evidencia": null,
+      "nota": "Sin medición todavía. El mapa no tiene escala ni norte, así que la distancia y el tiempo deben medirse en el sitio (app de pasos, Google Maps o recorrido).",
+      "pasos": [
+        "Sal del Hotel Chapola (7) por el camino del frente, en dirección a la Piscina semiolímpica (11).",
+        "Sigue el sendero que corre junto a la vía, pasando cerca de la Piscina semiolímpica (11), hasta el cruce que está frente al Auditorio Barranquero (16) y el Alquiler de bicicletas (17).",
+        "En el cruce, toma la vía que baja junto al Sendero de la Guadua, Mitos y Leyendas (59), con el bosque de guadua a un lado, hasta llegar cerca del Coliseo Guaduales (58).",
+        "Antes del Coliseo, sigue la vía que va hacia los lagos y pasa junto al Auditorio Faisán (54).",
+        "Al llegar al Restaurante Don Noé (51), toma el camino de la entrada: la Granja de Noé (53) queda enseguida."
+      ],
+      "estado_pasos": "estimado",
+      "trazado": {
+        "estado": "propuesto",
+        "validado_por_estudiante": false,
+        "sobre_camino_pct": 95.4,
+        "nota": "Ruta candidata de la auditoría. Entre el hotel y el cruce de los puntos 16 y 17 el trazado usa el sendero peatonal que va paralelo a la vía."
+      }
+    },
+    {
+      "id": "4-53",
+      "tipo": "granja",
+      "titulo": "Ruta a la Granja de Noé",
+      "origen": 4,
+      "origen_nombre": "Cabañas Caracolillo",
+      "destino": 53,
+      "destino_nombre": "Granja de Noé",
+      "puntos": [
+        [
+          21.25,
+          51.33
+        ],
+        [
+          21.42,
+          51.49
+        ],
+        [
+          22.42,
+          51.49
+        ],
+        [
+          23.58,
+          50.6
+        ],
+        [
+          23.83,
+          50.6
+        ],
+        [
+          25.17,
+          49.24
+        ],
+        [
+          25.0,
+          47.63
+        ],
+        [
+          25.83,
+          46.9
+        ],
+        [
+          30.08,
+          46.98
+        ],
+        [
+          33.0,
+          44.17
+        ],
+        [
+          37.67,
+          40.55
+        ],
+        [
+          39.67,
+          39.9
+        ],
+        [
+          43.67,
+          39.18
+        ],
+        [
+          44.75,
+          38.78
+        ],
+        [
+          46.42,
+          38.78
+        ],
+        [
+          47.92,
+          40.39
+        ],
+        [
+          47.92,
+          41.75
+        ],
+        [
+          47.58,
+          42.56
+        ],
+        [
+          46.08,
+          43.77
+        ],
+        [
+          46.08,
+          45.53
+        ],
+        [
+          45.83,
+          46.1
+        ],
+        [
+          46.25,
+          46.5
+        ],
+        [
+          46.75,
+          49.96
+        ],
+        [
+          47.42,
+          50.68
+        ],
+        [
+          47.92,
+          50.76
+        ],
+        [
+          48.33,
+          51.17
+        ],
+        [
+          49.17,
+          51.33
+        ],
+        [
+          51.42,
+          50.76
+        ],
+        [
+          52.75,
+          50.04
+        ],
+        [
+          53.92,
+          48.99
+        ],
+        [
+          54.42,
+          48.99
+        ],
+        [
+          55.67,
+          48.03
+        ],
+        [
+          57.0,
+          47.87
+        ],
+        [
+          57.83,
+          48.11
+        ],
+        [
+          58.25,
+          48.51
+        ],
+        [
+          59.08,
+          48.51
+        ],
+        [
+          60.25,
+          47.39
+        ],
+        [
+          60.25,
+          46.74
+        ],
+        [
+          61.08,
+          46.34
+        ],
+        [
+          61.75,
+          45.7
+        ],
+        [
+          62.33,
+          45.7
+        ],
+        [
+          64.08,
+          47.3
+        ]
+      ],
+      "distancia_m": 750,
+      "tiempo_min": 10,
+      "estado": "medido",
+      "metodo": "Google Maps, a pie",
+      "fecha": "2026-11",
+      "evidencia": "google-maps-4-caracolillo-a-granja-750m-10min.png",
+      "nota": "Aportado en imagenesmapa.docx («cabañas caracolillo a la granja de Noe. 10 min 750 m»). La misma colaboradora anotó otra medición desde Caracolillo (950 m · 13 min, image5): se conserva solo como evidencia por decisión del estudiante (2026-11-26).",
+      "pasos": [
+        "Sal de las Cabañas Caracolillo (4) por el sendero que pasa entre las cabañas, en dirección al Hotel Chapola (7).",
+        "Frente al Hotel Chapola (7), toma el camino que va hacia la Piscina semiolímpica (11).",
+        "Sigue el sendero que corre junto a la vía, pasando cerca de la Piscina semiolímpica (11), hasta el cruce que está frente al Auditorio Barranquero (16) y el Alquiler de bicicletas (17).",
+        "En el cruce, toma la vía que baja junto al Sendero de la Guadua, Mitos y Leyendas (59), con el bosque de guadua a un lado, hasta llegar cerca del Coliseo Guaduales (58).",
+        "Antes del Coliseo, sigue la vía que va hacia los lagos y pasa junto al Auditorio Faisán (54).",
+        "Al llegar al Restaurante Don Noé (51), toma el camino de la entrada: la Granja de Noé (53) queda enseguida."
+      ],
+      "estado_pasos": "estimado",
+      "trazado": {
+        "estado": "propuesto",
+        "validado_por_estudiante": false,
+        "sobre_camino_pct": 93.8,
+        "nota": "Une el sendero de las cabañas con la ruta del Hotel Chapola."
+      }
+    },
+    {
+      "id": "45-53",
+      "tipo": "granja",
+      "titulo": "Ruta a la Granja de Noé",
+      "origen": 45,
+      "origen_nombre": "Cabañas Consotá",
+      "destino": 53,
+      "destino_nombre": "Granja de Noé",
+      "puntos": [
+        [
+          72.6,
+          20.05
+        ],
+        [
+          72.45,
+          22.5
+        ],
+        [
+          73.25,
+          24.46
+        ],
+        [
+          74.08,
+          25.66
+        ],
+        [
+          75.58,
+          27.11
+        ],
+        [
+          78.25,
+          27.27
+        ],
+        [
+          78.58,
+          27.92
+        ],
+        [
+          78.58,
+          28.56
+        ],
+        [
+          79.42,
+          29.69
+        ],
+        [
+          79.42,
+          30.49
+        ],
+        [
+          76.58,
+          33.07
+        ],
+        [
+          75.58,
+          34.75
+        ],
+        [
+          74.58,
+          35.72
+        ],
+        [
+          73.17,
+          36.6
+        ],
+        [
+          69.58,
+          40.31
+        ],
+        [
+          68.33,
+          40.95
+        ],
+        [
+          65.92,
+          41.43
+        ],
+        [
+          65.42,
+          41.75
+        ],
+        [
+          66.0,
+          43.2
+        ],
+        [
+          65.7,
+          44.9
+        ],
+        [
+          64.5,
+          46.9
+        ]
+      ],
+      "distancia_m": null,
+      "tiempo_min": null,
+      "estado": "por confirmar",
+      "metodo": null,
+      "fecha": null,
+      "evidencia": null,
+      "nota": "Sin medición todavía. El mapa no tiene escala ni norte, así que la distancia y el tiempo deben medirse en el sitio (app de pasos, Google Maps o recorrido).",
+      "pasos": [
+        "Sal de las Cabañas Consotá (45) por el andén que pasa junto a la piscina de las cabañas y el Restaurante Cacique Consotá (44).",
+        "Toma la vía que pasa junto al Liceo Bilingüe Educa (46).",
+        "Sigue la vía que bordea los Lagos de pesca (47), pasando cerca del Restaurante Lagos (48), la Réplica de Pereira antigua (49) y la Fonda (50).",
+        "Continúa por la vía hasta llegar detrás del Restaurante Don Noé (51).",
+        "Pasa por el costado del restaurante, junto al Trapiche (52): la Granja de Noé (53) queda enseguida."
+      ],
+      "estado_pasos": "estimado",
+      "trazado": {
+        "estado": "propuesto",
+        "validado_por_estudiante": false,
+        "sobre_camino_pct": 78.7,
+        "nota": "El dibujo no muestra sendero entre la vía de los lagos y la granja (la vía pasa detrás del techo del Restaurante Don Noé): ese tramo final, junto al Trapiche (52), es supuesto y debe confirmarse en el sitio."
+      }
+    },
+    {
+      "id": "2-3",
+      "tipo": "llegada",
+      "titulo": "Cómo llegar a la Recepción alojamiento",
+      "origen": 2,
+      "origen_nombre": "Taquillas de ingreso",
+      "destino": 3,
+      "destino_nombre": "Recepción alojamiento",
+      "puntos": [
+        [
+          30.17,
+          52.78
+        ],
+        [
+          30.25,
+          54.95
+        ],
+        [
+          29.83,
+          55.35
+        ],
+        [
+          29.0,
+          55.35
+        ],
+        [
+          27.33,
+          54.06
+        ],
+        [
+          26.67,
+          53.42
+        ],
+        [
+          26.67,
+          53.1
+        ]
+      ],
+      "distancia_m": null,
+      "tiempo_min": null,
+      "estado": "por confirmar",
+      "metodo": null,
+      "fecha": null,
+      "evidencia": null,
+      "nota": "Sin medición todavía. El mapa no tiene escala ni norte, así que la distancia y el tiempo deben medirse en el sitio (app de pasos, Google Maps o recorrido).",
+      "pasos": [
+        "Desde las Taquillas de ingreso (2), avanza por el borde del Parqueadero (1) hacia la casa de la Recepción alojamiento (3).",
+        "La Recepción alojamiento (3) es la casa de techo oscuro, junto al parqueadero."
+      ],
+      "estado_pasos": "estimado",
+      "trazado": {
+        "estado": "propuesto",
+        "validado_por_estudiante": false,
+        "sobre_camino_pct": 96.5,
+        "nota": "El tramo va por el parqueadero; el dibujo no muestra un andén peatonal entre las taquillas y la recepción. Confirmar en el sitio."
+      }
+    },
+    {
+      "id": "2-4",
+      "tipo": "llegada",
+      "titulo": "Cómo llegar a las Cabañas Caracolillo",
+      "origen": 2,
+      "origen_nombre": "Taquillas de ingreso",
+      "destino": 4,
+      "destino_nombre": "Cabañas Caracolillo",
+      "puntos": [
+        [
+          30.17,
+          52.78
+        ],
+        [
+          30.25,
+          54.95
+        ],
+        [
+          29.83,
+          55.35
+        ],
+        [
+          29.0,
+          55.35
+        ],
+        [
+          26.67,
+          53.42
+        ],
+        [
+          26.58,
+          51.49
+        ],
+        [
+          27.08,
+          51.01
+        ],
+        [
+          27.25,
+          50.52
+        ],
+        [
+          27.25,
+          50.12
+        ],
+        [
+          26.75,
+          49.64
+        ],
+        [
+          25.33,
+          49.4
+        ],
+        [
+          24.0,
+          50.6
+        ],
+        [
+          23.58,
+          50.6
+        ],
+        [
+          22.42,
+          51.49
+        ],
+        [
+          21.42,
+          51.49
+        ],
+        [
+          21.25,
+          51.33
+        ]
+      ],
+      "distancia_m": null,
+      "tiempo_min": null,
+      "estado": "por confirmar",
+      "metodo": null,
+      "fecha": null,
+      "evidencia": null,
+      "nota": "Sin medición todavía. El mapa no tiene escala ni norte, así que la distancia y el tiempo deben medirse en el sitio (app de pasos, Google Maps o recorrido).",
+      "pasos": [
+        "Desde las Taquillas de ingreso (2), avanza por el borde del Parqueadero (1) hasta la Recepción alojamiento (3).",
+        "Desde la Recepción, toma el sendero que sube hacia el Hotel Chapola (7).",
+        "Antes de llegar al hotel, gira por el sendero que entra entre las casitas de las Cabañas Caracolillo (4)."
+      ],
+      "estado_pasos": "estimado",
+      "trazado": {
+        "estado": "propuesto",
+        "validado_por_estudiante": false,
+        "sobre_camino_pct": 80.1,
+        "nota": "Pasa por la Recepción alojamiento (3), donde normalmente se hace el registro. El tramo del parqueadero no tiene andén dibujado."
+      }
+    },
+    {
+      "id": "7-44",
+      "tipo": "lugar",
+      "titulo": "Cómo llegar al Restaurante Cacique Consotá",
+      "origen": 7,
+      "origen_nombre": "Hotel Chapola",
+      "destino": 44,
+      "destino_nombre": "Restaurante Cacique Consotá",
+      "puntos": [
+        [
+          25.5,
+          47.22
+        ],
+        [
+          25.83,
+          46.9
+        ],
+        [
+          30.08,
+          46.98
+        ],
+        [
+          33.0,
+          44.17
+        ],
+        [
+          35.92,
+          41.83
+        ],
+        [
+          37.67,
+          40.55
+        ],
+        [
+          38.83,
+          40.14
+        ],
+        [
+          43.67,
+          39.18
+        ],
+        [
+          44.75,
+          38.78
+        ],
+        [
+          46.42,
+          38.78
+        ],
+        [
+          47.42,
+          39.74
+        ],
+        [
+          48.25,
+          39.74
+        ],
+        [
+          50.0,
+          39.02
+        ],
+        [
+          51.58,
+          37.89
+        ],
+        [
+          52.83,
+          36.69
+        ],
+        [
+          53.58,
+          36.6
+        ],
+        [
+          55.83,
+          34.84
+        ],
+        [
+          57.58,
+          33.15
+        ],
+        [
+          57.58,
+          32.9
+        ],
+        [
+          60.33,
+          30.57
+        ],
+        [
+          64.42,
+          26.47
+        ],
+        [
+          68.0,
+          26.39
+        ],
+        [
+          69.58,
+          24.86
+        ],
+        [
+          70.33,
+          24.86
+        ],
+        [
+          70.58,
+          24.62
+        ]
+      ],
+      "distancia_m": 650,
+      "tiempo_min": 9,
+      "estado": "medido",
+      "metodo": "Google Maps, a pie",
+      "fecha": "2026-11",
+      "evidencia": "google-maps-7-hotel-chapola-a-44-cacique-650m-9min.png",
+      "nota": "Aportado en imagenesmapa.docx («hotel chapola a restaurante cacique: 9 minutos 650 m»).",
+      "pasos": [
+        "Sal del Hotel Chapola (7) por el camino del frente, en dirección a la Piscina semiolímpica (11).",
+        "Sigue el sendero junto a la vía hasta el cruce que está frente al Auditorio Barranquero (16) y el Alquiler de bicicletas (17).",
+        "Toma la vía principal, pasando cerca del Minimercado (25), el Consotá Café (29) y la Zona de juegos infantiles (31).",
+        "La vía llega a la zona de la Enfermería (42) y la Taquilla de servicios (41); el Restaurante Cacique Consotá (44) está en el segundo piso, al ingreso de Cabañas Consotá, junto a la Recepción Cabañas Consotá (43)."
+      ],
+      "estado_pasos": "estimado",
+      "trazado": {
+        "estado": "propuesto",
+        "validado_por_estudiante": false,
+        "sobre_camino_pct": 99.4,
+        "nota": "Ruta agregada en el Prompt 07B. La captura de Google Maps muestra que va por la vía principal, junto a las piscinas; aquí se dibuja sobre los caminos del mapa ilustrado."
+      }
+    },
+    {
+      "id": "2-43",
+      "tipo": "llegada",
+      "titulo": "Cómo llegar a la Recepción Cabañas Consotá",
+      "origen": 2,
+      "origen_nombre": "Taquillas de ingreso",
+      "destino": 43,
+      "destino_nombre": "Recepción Cabañas Consotá",
+      "puntos": [
+        [
+          30.17,
+          52.78
+        ],
+        [
+          30.0,
+          52.45
+        ],
+        [
+          30.5,
+          51.89
+        ],
+        [
+          30.5,
+          51.09
+        ],
+        [
+          30.25,
+          50.76
+        ],
+        [
+          30.42,
+          50.12
+        ],
+        [
+          31.08,
+          49.48
+        ],
+        [
+          31.5,
+          48.59
+        ],
+        [
+          32.25,
+          47.71
+        ],
+        [
+          36.67,
+          43.36
+        ],
+        [
+          38.58,
+          42.16
+        ],
+        [
+          40.0,
+          41.51
+        ],
+        [
+          41.42,
+          41.19
+        ],
+        [
+          41.92,
+          40.71
+        ],
+        [
+          46.42,
+          40.47
+        ],
+        [
+          46.92,
+          40.06
+        ],
+        [
+          50.0,
+          39.02
+        ],
+        [
+          51.58,
+          37.89
+        ],
+        [
+          52.83,
+          36.69
+        ],
+        [
+          53.58,
+          36.6
+        ],
+        [
+          55.83,
+          34.84
+        ],
+        [
+          57.58,
+          33.15
+        ],
+        [
+          57.58,
+          32.9
+        ],
+        [
+          60.33,
+          30.57
+        ],
+        [
+          64.42,
+          26.47
+        ],
+        [
+          68.0,
+          26.39
+        ],
+        [
+          69.58,
+          24.86
+        ],
+        [
+          70.33,
+          24.86
+        ],
+        [
+          70.58,
+          24.62
+        ]
+      ],
+      "distancia_m": null,
+      "tiempo_min": null,
+      "estado": "por confirmar",
+      "metodo": null,
+      "fecha": null,
+      "evidencia": null,
+      "nota": "Sin medición todavía. El mapa no tiene escala ni norte, así que la distancia y el tiempo deben medirse en el sitio (app de pasos, Google Maps o recorrido).",
+      "pasos": [
+        "Desde las Taquillas de ingreso (2), toma la vía principal que pasa junto al bosque de guadua del Sendero de la Guadua, Mitos y Leyendas (59).",
+        "Sigue la vía principal pasando cerca del Minimercado (25) y del Consotá Café (29).",
+        "Continúa por la vía frente al Restaurante Picando (27) y la Zona de juegos infantiles (31).",
+        "La vía llega a la zona de la Enfermería (42) y la Taquilla de servicios (41); sigue hasta la Recepción Cabañas Consotá (43), al lado del Restaurante Cacique Consotá (44)."
+      ],
+      "estado_pasos": "estimado",
+      "trazado": {
+        "estado": "propuesto",
+        "validado_por_estudiante": false,
+        "sobre_camino_pct": 96.5,
+        "nota": "Recorrido largo por la vía principal del parque. Desde la Recepción Cabañas Consotá (43) se sigue a las Cabañas Consotá (45)."
+      }
+    },
+    {
+      "id": "7-49",
+      "tipo": "lugar",
+      "titulo": "Cómo llegar a la Réplica de Pereira antigua",
+      "origen": 7,
+      "origen_nombre": "Hotel Chapola",
+      "destino": 49,
+      "destino_nombre": "Réplica de Pereira antigua",
+      "puntos": [
+        [
+          25.5,
+          47.22
+        ],
+        [
+          25.83,
+          46.9
+        ],
+        [
+          30.08,
+          46.98
+        ],
+        [
+          33.0,
+          44.17
+        ],
+        [
+          37.67,
+          40.55
+        ],
+        [
+          39.67,
+          39.9
+        ],
+        [
+          43.67,
+          39.18
+        ],
+        [
+          44.75,
+          38.78
+        ],
+        [
+          46.42,
+          38.78
+        ],
+        [
+          47.92,
+          40.39
+        ],
+        [
+          47.83,
+          42.08
+        ],
+        [
+          47.58,
+          42.56
+        ],
+        [
+          46.08,
+          43.77
+        ],
+        [
+          46.08,
+          45.53
+        ],
+        [
+          45.83,
+          45.78
+        ],
+        [
+          45.83,
+          46.1
+        ],
+        [
+          46.25,
+          46.5
+        ],
+        [
+          46.75,
+          49.96
+        ],
+        [
+          47.42,
+          50.68
+        ],
+        [
+          47.92,
+          50.76
+        ],
+        [
+          48.33,
+          51.17
+        ],
+        [
+          48.75,
+          51.33
+        ],
+        [
+          49.67,
+          51.25
+        ],
+        [
+          50.08,
+          50.93
+        ],
+        [
+          50.25,
+          49.64
+        ],
+        [
+          50.83,
+          48.43
+        ],
+        [
+          52.08,
+          47.22
+        ],
+        [
+          53.17,
+          46.58
+        ],
+        [
+          54.42,
+          45.37
+        ],
+        [
+          55.83,
+          45.37
+        ],
+        [
+          56.17,
+          45.21
+        ],
+        [
+          57.67,
+          43.77
+        ],
+        [
+          60.0,
+          42.24
+        ],
+        [
+          62.25,
+          41.67
+        ],
+        [
+          63.0,
+          41.27
+        ],
+        [
+          63.5,
+          41.35
+        ],
+        [
+          63.92,
+          41.75
+        ],
+        [
+          65.42,
+          41.75
+        ],
+        [
+          65.92,
+          41.43
+        ],
+        [
+          68.33,
+          40.95
+        ],
+        [
+          69.58,
+          40.31
+        ],
+        [
+          72.17,
+          37.65
+        ],
+        [
+          72.83,
+          37.49
+        ],
+        [
+          75.08,
+          35.8
+        ],
+        [
+          75.92,
+          35.8
+        ],
+        [
+          76.5,
+          35.56
+        ],
+        [
+          77.83,
+          35.72
+        ]
+      ],
+      "distancia_m": 850,
+      "tiempo_min": 12,
+      "estado": "medido",
+      "metodo": "Google Maps, a pie",
+      "fecha": "2026-11",
+      "evidencia": "google-maps-7-hotel-chapola-a-49-pereira-antigua-850m-12min.png",
+      "nota": "Documento de ajustes del profesor («Distancia hotel chapola a replica de Pereira antigua: 12 minutos – 850 m», image9).",
+      "pasos": [
+        "Sal del Hotel Chapola (7) por el camino del frente, en dirección a la Piscina semiolímpica (11).",
+        "Sigue el sendero que corre junto a la vía, pasando cerca de la Piscina semiolímpica (11), hasta el cruce que está frente al Auditorio Barranquero (16) y el Alquiler de bicicletas (17).",
+        "En el cruce, toma la vía que baja junto al Sendero de la Guadua, Mitos y Leyendas (59), con el bosque de guadua a un lado, hasta llegar cerca del Coliseo Guaduales (58).",
+        "Antes del Coliseo, sigue la vía que va hacia los lagos y pasa junto al Auditorio Faisán (54).",
+        "Sigue la vía que pasa junto al Restaurante Don Noé (51) y bordea los Lagos de pesca (47).",
+        "Pasa junto a la Fonda (50): la Réplica de Pereira antigua (49) queda enseguida, junto a la fuente."
+      ],
+      "estado_pasos": "estimado",
+      "trazado": {
+        "estado": "propuesto",
+        "validado_por_estudiante": false,
+        "sobre_camino_pct": 98.3,
+        "nota": "Ruta agregada en el Prompt 07E. Usa el mismo camino de la ruta a la Granja hasta la vía de los lagos y luego esa vía hasta la plazoleta de la Réplica de Pereira antigua."
+      }
+    },
+    {
+      "id": "4-55",
+      "tipo": "lugar",
+      "titulo": "Cómo llegar a la Piscina de olas",
+      "origen": 4,
+      "origen_nombre": "Cabañas Caracolillo",
+      "destino": 55,
+      "destino_nombre": "Piscina de olas",
+      "puntos": [
+        [
+          21.25,
+          51.33
+        ],
+        [
+          21.42,
+          51.49
+        ],
+        [
+          22.42,
+          51.49
+        ],
+        [
+          23.58,
+          50.6
+        ],
+        [
+          23.83,
+          50.6
+        ],
+        [
+          25.17,
+          49.24
+        ],
+        [
+          25.0,
+          47.63
+        ],
+        [
+          25.83,
+          46.9
+        ],
+        [
+          30.08,
+          46.98
+        ],
+        [
+          33.0,
+          44.17
+        ],
+        [
+          37.67,
+          40.55
+        ],
+        [
+          39.67,
+          39.9
+        ],
+        [
+          43.67,
+          39.18
+        ],
+        [
+          44.75,
+          38.78
+        ],
+        [
+          46.42,
+          38.78
+        ],
+        [
+          47.92,
+          40.39
+        ],
+        [
+          47.83,
+          42.08
+        ],
+        [
+          47.58,
+          42.56
+        ],
+        [
+          46.08,
+          43.77
+        ],
+        [
+          46.08,
+          45.53
+        ],
+        [
+          45.83,
+          45.78
+        ],
+        [
+          45.83,
+          46.1
+        ],
+        [
+          46.25,
+          46.5
+        ],
+        [
+          46.75,
+          49.96
+        ],
+        [
+          47.42,
+          50.68
+        ],
+        [
+          47.92,
+          50.76
+        ],
+        [
+          48.33,
+          51.17
+        ],
+        [
+          49.25,
+          51.57
+        ],
+        [
+          49.83,
+          51.57
+        ],
+        [
+          50.25,
+          51.97
+        ],
+        [
+          50.25,
+          52.7
+        ],
+        [
+          51.0,
+          53.18
+        ]
+      ],
+      "distancia_m": 950,
+      "tiempo_min": 13,
+      "estado": "medido",
+      "metodo": "Google Maps, a pie",
+      "fecha": "2026-11",
+      "evidencia": "google-maps-caracolillo-a-granja-950m-13min.png",
+      "nota": "Documento de ajustes del profesor («cabañas caracolillo a piscinas de olas, tubogan 13 min- 950m a paso normal», image5). Destino por defecto: 55 Piscina de olas (según el texto); la captura termina cerca de la Zona de Conejos y la Granja de Noé: por confirmar con el estudiante.",
+      "pasos": [
+        "Sal de las Cabañas Caracolillo (4) por el sendero que pasa entre las cabañas, en dirección al Hotel Chapola (7).",
+        "Frente al Hotel Chapola (7), toma el camino que va hacia la Piscina semiolímpica (11).",
+        "Sigue el sendero que corre junto a la vía, pasando cerca de la Piscina semiolímpica (11), hasta el cruce que está frente al Auditorio Barranquero (16) y el Alquiler de bicicletas (17).",
+        "En el cruce, toma la vía que baja junto al Sendero de la Guadua, Mitos y Leyendas (59), con el bosque de guadua a un lado, hasta llegar cerca del Coliseo Guaduales (58).",
+        "Junto al Coliseo Guaduales (58), entra a la zona de piscinas: la Piscina de olas (55) está al lado de la Piscina para niños (56) y del Tobogán y río lento (57)."
+      ],
+      "estado_pasos": "estimado",
+      "trazado": {
+        "estado": "propuesto",
+        "validado_por_estudiante": false,
+        "sobre_camino_pct": 96.1,
+        "nota": "Ruta agregada en el Prompt 07E. Destino por defecto: Piscina de olas (55), como dice el texto del documento; la captura de Google Maps termina cerca de la Zona de Conejos y la Granja de Noé (destino por confirmar con el estudiante)."
+      }
+    }
+  ]
+}
